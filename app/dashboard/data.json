@@ -1,0 +1,614 @@
+[
+  {
+    "id": 1,
+    "header": "SSD 901",
+    "type": "Furniture",
+    "status": "Low Stock",
+    "target": "68",
+    "limit": "133",
+    "reviewer": "FashionInc"
+  },
+  {
+    "id": 2,
+    "header": "Keyboard 614",
+    "type": "Furniture",
+    "status": "Low Stock",
+    "target": "37",
+    "limit": "720",
+    "reviewer": "FashionInc"
+  },
+  {
+    "id": 3,
+    "header": "Monitor 541",
+    "type": "Food",
+    "status": "In Stock",
+    "target": "52",
+    "limit": "15",
+    "reviewer": "SportGear"
+  },
+  {
+    "id": 4,
+    "header": "Elbow Pads 239",
+    "type": "Sports",
+    "status": "Discontinued",
+    "target": "73",
+    "limit": "316",
+    "reviewer": "Elite Traders"
+  },
+  {
+    "id": 5,
+    "header": "Lamp 286",
+    "type": "Food",
+    "status": "Out of Stock",
+    "target": "70",
+    "limit": "380",
+    "reviewer": "Global Suppliers"
+  },
+  {
+    "id": 6,
+    "header": "Knee Pads 282",
+    "type": "Clothing",
+    "status": "In Stock",
+    "target": "52",
+    "limit": "31",
+    "reviewer": "TechCorp"
+  },
+  {
+    "id": 7,
+    "header": "Bicycle 729",
+    "type": "Clothing",
+    "status": "Discontinued",
+    "target": "0",
+    "limit": "867",
+    "reviewer": "Premium Goods"
+  },
+  {
+    "id": 8,
+    "header": "Chair 440",
+    "type": "Furniture",
+    "status": "Low Stock",
+    "target": "48",
+    "limit": "707",
+    "reviewer": "SportGear"
+  },
+  {
+    "id": 9,
+    "header": "Banana 562",
+    "type": "Electronics",
+    "status": "Out of Stock",
+    "target": "86",
+    "limit": "649",
+    "reviewer": "TechCorp"
+  },
+  {
+    "id": 10,
+    "header": "Socks 898",
+    "type": "Toys",
+    "status": "Low Stock",
+    "target": "5",
+    "limit": "732",
+    "reviewer": "HomeFurnish"
+  },
+  {
+    "id": 11,
+    "header": "Lamp 936",
+    "type": "Furniture",
+    "status": "Discontinued",
+    "target": "69",
+    "limit": "736",
+    "reviewer": "Eddie Lake Co"
+  },
+  {
+    "id": 12,
+    "header": "Scanner 343",
+    "type": "Electronics",
+    "status": "Low Stock",
+    "target": "24",
+    "limit": "897",
+    "reviewer": "Premium Goods"
+  },
+  {
+    "id": 13,
+    "header": "Ruler 939",
+    "type": "Electronics",
+    "status": "Low Stock",
+    "target": "27",
+    "limit": "481",
+    "reviewer": "ToyLand"
+  },
+  {
+    "id": 14,
+    "header": "Banana 576",
+    "type": "Electronics",
+    "status": "Out of Stock",
+    "target": "60",
+    "limit": "320",
+    "reviewer": "FoodMart"
+  },
+  {
+    "id": 15,
+    "header": "Yogurt 465",
+    "type": "Electronics",
+    "status": "Low Stock",
+    "target": "78",
+    "limit": "615",
+    "reviewer": "ToyLand"
+  },
+  {
+    "id": 16,
+    "header": "Ruler 117",
+    "type": "Furniture",
+    "status": "In Stock",
+    "target": "57",
+    "limit": "761",
+    "reviewer": "Elite Traders"
+  },
+  {
+    "id": 17,
+    "header": "Knee Pads 772",
+    "type": "Clothing",
+    "status": "Out of Stock",
+    "target": "24",
+    "limit": "616",
+    "reviewer": "Assign Supplier"
+  },
+  {
+    "id": 18,
+    "header": "Hat 542",
+    "type": "Toys",
+    "status": "In Stock",
+    "target": "58",
+    "limit": "568",
+    "reviewer": "ToyLand"
+  },
+  {
+    "id": 19,
+    "header": "Desk 278",
+    "type": "Toys",
+    "status": "Discontinued",
+    "target": "99",
+    "limit": "992",
+    "reviewer": "ToyLand"
+  },
+  {
+    "id": 20,
+    "header": "Knee Pads 467",
+    "type": "Electronics",
+    "status": "Discontinued",
+    "target": "91",
+    "limit": "502",
+    "reviewer": "ToyLand"
+  },
+  {
+    "id": 21,
+    "header": "Pencil 939",
+    "type": "Office Supplies",
+    "status": "In Stock",
+    "target": "15",
+    "limit": "120",
+    "reviewer": "Elite Traders"
+  },
+  {
+    "id": 22,
+    "header": "Stuffed Animal 373",
+    "type": "Furniture",
+    "status": "In Stock",
+    "target": "69",
+    "limit": "928",
+    "reviewer": "FoodMart"
+  },
+  {
+    "id": 23,
+    "header": "Notebook 981",
+    "type": "Sports",
+    "status": "In Stock",
+    "target": "87",
+    "limit": "294",
+    "reviewer": "Elite Traders"
+  },
+  {
+    "id": 24,
+    "header": "Monitor 370",
+    "type": "Toys",
+    "status": "Out of Stock",
+    "target": "41",
+    "limit": "557",
+    "reviewer": "OfficeWorld"
+  },
+  {
+    "id": 25,
+    "header": "Cooler 100",
+    "type": "Furniture",
+    "status": "In Stock",
+    "target": "42",
+    "limit": "935",
+    "reviewer": "Budget Suppliers"
+  },
+  {
+    "id": 26,
+    "header": "Socks 219",
+    "type": "Food",
+    "status": "Out of Stock",
+    "target": "81",
+    "limit": "67",
+    "reviewer": "Elite Traders"
+  },
+  {
+    "id": 27,
+    "header": "Toy Car 168",
+    "type": "Clothing",
+    "status": "Discontinued",
+    "target": "12",
+    "limit": "41",
+    "reviewer": "Assign Supplier"
+  },
+  {
+    "id": 28,
+    "header": "Lamp 642",
+    "type": "Sports",
+    "status": "In Stock",
+    "target": "18",
+    "limit": "136",
+    "reviewer": "Global Suppliers"
+  },
+  {
+    "id": 29,
+    "header": "Hat 117",
+    "type": "Furniture",
+    "status": "Out of Stock",
+    "target": "33",
+    "limit": "103",
+    "reviewer": "FoodMart"
+  },
+  {
+    "id": 30,
+    "header": "Smartphone 212",
+    "type": "Toys",
+    "status": "Low Stock",
+    "target": "28",
+    "limit": "393",
+    "reviewer": "Eddie Lake Co"
+  },
+  {
+    "id": 31,
+    "header": "Desk 277",
+    "type": "Food",
+    "status": "In Stock",
+    "target": "51",
+    "limit": "17",
+    "reviewer": "SportGear"
+  },
+  {
+    "id": 32,
+    "header": "Pen 435",
+    "type": "Toys",
+    "status": "In Stock",
+    "target": "46",
+    "limit": "459",
+    "reviewer": "Premium Goods"
+  },
+  {
+    "id": 33,
+    "header": "Motherboard 504",
+    "type": "Food",
+    "status": "Out of Stock",
+    "target": "80",
+    "limit": "338",
+    "reviewer": "Premium Goods"
+  },
+  {
+    "id": 34,
+    "header": "Power Supply 109",
+    "type": "Clothing",
+    "status": "Low Stock",
+    "target": "90",
+    "limit": "44",
+    "reviewer": "FashionInc"
+  },
+  {
+    "id": 35,
+    "header": "Lamp 603",
+    "type": "Sports",
+    "status": "Low Stock",
+    "target": "14",
+    "limit": "841",
+    "reviewer": "Premium Goods"
+  },
+  {
+    "id": 36,
+    "header": "Pillow 302",
+    "type": "Clothing",
+    "status": "Low Stock",
+    "target": "22",
+    "limit": "436",
+    "reviewer": "OfficeWorld"
+  },
+  {
+    "id": 37,
+    "header": "Chair 178",
+    "type": "Clothing",
+    "status": "Out of Stock",
+    "target": "49",
+    "limit": "270",
+    "reviewer": "Eddie Lake Co"
+  },
+  {
+    "id": 38,
+    "header": "RAM Module 167",
+    "type": "Food",
+    "status": "Discontinued",
+    "target": "27",
+    "limit": "17",
+    "reviewer": "HomeFurnish"
+  },
+  {
+    "id": 39,
+    "header": "Hard Drive 135",
+    "type": "Office Supplies",
+    "status": "Low Stock",
+    "target": "3",
+    "limit": "867",
+    "reviewer": "Prime Distributors"
+  },
+  {
+    "id": 40,
+    "header": "Blanket 443",
+    "type": "Furniture",
+    "status": "Low Stock",
+    "target": "19",
+    "limit": "649",
+    "reviewer": "OfficeWorld"
+  },
+  {
+    "id": 41,
+    "header": "Apple 474",
+    "type": "Clothing",
+    "status": "Low Stock",
+    "target": "83",
+    "limit": "28",
+    "reviewer": "Jamik Imports"
+  },
+  {
+    "id": 42,
+    "header": "Jeans 616",
+    "type": "Furniture",
+    "status": "In Stock",
+    "target": "40",
+    "limit": "398",
+    "reviewer": "TechCorp"
+  },
+  {
+    "id": 43,
+    "header": "Yogurt 964",
+    "type": "Electronics",
+    "status": "Low Stock",
+    "target": "83",
+    "limit": "702",
+    "reviewer": "OfficeWorld"
+  },
+  {
+    "id": 44,
+    "header": "Lamp 956",
+    "type": "Clothing",
+    "status": "Low Stock",
+    "target": "26",
+    "limit": "143",
+    "reviewer": "HomeFurnish"
+  },
+  {
+    "id": 45,
+    "header": "Tablet 562",
+    "type": "Office Supplies",
+    "status": "Out of Stock",
+    "target": "59",
+    "limit": "108",
+    "reviewer": "OfficeWorld"
+  },
+  {
+    "id": 46,
+    "header": "Monitor 390",
+    "type": "Toys",
+    "status": "Low Stock",
+    "target": "88",
+    "limit": "314",
+    "reviewer": "FoodMart"
+  },
+  {
+    "id": 47,
+    "header": "Mouse 564",
+    "type": "Sports",
+    "status": "Out of Stock",
+    "target": "35",
+    "limit": "926",
+    "reviewer": "Jamik Imports"
+  },
+  {
+    "id": 48,
+    "header": "Microphone 767",
+    "type": "Toys",
+    "status": "Discontinued",
+    "target": "34",
+    "limit": "204",
+    "reviewer": "Eddie Lake Co"
+  },
+  {
+    "id": 49,
+    "header": "Skateboard 748",
+    "type": "Food",
+    "status": "Low Stock",
+    "target": "63",
+    "limit": "553",
+    "reviewer": "Prime Distributors"
+  },
+  {
+    "id": 50,
+    "header": "Graphics Card 336",
+    "type": "Food",
+    "status": "Out of Stock",
+    "target": "93",
+    "limit": "938",
+    "reviewer": "Prime Distributors"
+  },
+  {
+    "id": 51,
+    "header": "Pillow 470",
+    "type": "Toys",
+    "status": "Out of Stock",
+    "target": "66",
+    "limit": "792",
+    "reviewer": "Assign Supplier"
+  },
+  {
+    "id": 52,
+    "header": "Camera 475",
+    "type": "Clothing",
+    "status": "Out of Stock",
+    "target": "76",
+    "limit": "718",
+    "reviewer": "Global Suppliers"
+  },
+  {
+    "id": 53,
+    "header": "Bread 520",
+    "type": "Sports",
+    "status": "In Stock",
+    "target": "88",
+    "limit": "21",
+    "reviewer": "Global Suppliers"
+  },
+  {
+    "id": 54,
+    "header": "Lamp 360",
+    "type": "Electronics",
+    "status": "Out of Stock",
+    "target": "57",
+    "limit": "310",
+    "reviewer": "Prime Distributors"
+  },
+  {
+    "id": 55,
+    "header": "Motherboard 639",
+    "type": "Office Supplies",
+    "status": "Low Stock",
+    "target": "50",
+    "limit": "524",
+    "reviewer": "SportGear"
+  },
+  {
+    "id": 56,
+    "header": "Toy Car 928",
+    "type": "Sports",
+    "status": "Low Stock",
+    "target": "55",
+    "limit": "805",
+    "reviewer": "Budget Suppliers"
+  },
+  {
+    "id": 57,
+    "header": "Yogurt 863",
+    "type": "Clothing",
+    "status": "Low Stock",
+    "target": "31",
+    "limit": "610",
+    "reviewer": "Global Suppliers"
+  },
+  {
+    "id": 58,
+    "header": "Gloves 866",
+    "type": "Furniture",
+    "status": "Out of Stock",
+    "target": "77",
+    "limit": "480",
+    "reviewer": "ToyLand"
+  },
+  {
+    "id": 59,
+    "header": "Tablet 560",
+    "type": "Sports",
+    "status": "Discontinued",
+    "target": "54",
+    "limit": "227",
+    "reviewer": "OfficeWorld"
+  },
+  {
+    "id": 60,
+    "header": "Knee Pads 199",
+    "type": "Clothing",
+    "status": "Out of Stock",
+    "target": "79",
+    "limit": "542",
+    "reviewer": "Elite Traders"
+  },
+  {
+    "id": 61,
+    "header": "Tablet 707",
+    "type": "Clothing",
+    "status": "Low Stock",
+    "target": "53",
+    "limit": "405",
+    "reviewer": "OfficeWorld"
+  },
+  {
+    "id": 62,
+    "header": "Mouse 952",
+    "type": "Electronics",
+    "status": "Discontinued",
+    "target": "42",
+    "limit": "322",
+    "reviewer": "HomeFurnish"
+  },
+  {
+    "id": 63,
+    "header": "Microphone 502",
+    "type": "Office Supplies",
+    "status": "Low Stock",
+    "target": "42",
+    "limit": "789",
+    "reviewer": "OfficeWorld"
+  },
+  {
+    "id": 64,
+    "header": "Doll 132",
+    "type": "Food",
+    "status": "Low Stock",
+    "target": "69",
+    "limit": "692",
+    "reviewer": "HomeFurnish"
+  },
+  {
+    "id": 65,
+    "header": "Speaker 288",
+    "type": "Toys",
+    "status": "Low Stock",
+    "target": "62",
+    "limit": "637",
+    "reviewer": "Premium Goods"
+  },
+  {
+    "id": 66,
+    "header": "Banana 242",
+    "type": "Food",
+    "status": "Discontinued",
+    "target": "75",
+    "limit": "260",
+    "reviewer": "Elite Traders"
+  },
+  {
+    "id": 67,
+    "header": "Elbow Pads 683",
+    "type": "Sports",
+    "status": "Discontinued",
+    "target": "11",
+    "limit": "673",
+    "reviewer": "TechCorp"
+  },
+  {
+    "id": 68,
+    "header": "Yogurt 150",
+    "type": "Toys",
+    "status": "Low Stock",
+    "target": "36",
+    "limit": "57",
+    "reviewer": "Eddie Lake Co"
+  }
+]
